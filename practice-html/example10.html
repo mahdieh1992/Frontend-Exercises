@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width= device-width, initial-scale=1.0">
+        <title>Example of div tag</title>
+        <style>
+            *{
+                margin: 10px;
+            }
+            .warning {
+                border: 10px ridge red;
+                background-color: yellow;
+                padding: 0.5rem;
+                display: flex;
+                flex-direction: column;
+                width: fit-content;
+            }
+            .warning img {
+                width: 200px;
+                height: 200px;
+            }
+            .warning p {
+                font: small-caps bold 1rem sans-serif;
+                text-align: center;
+            }
+            
+            .shadow-box {
+                border: 1px solid #333333;
+                width: 15em;
+                box-shadow: 10px 8px 5px #444444;
+                background-image: linear-gradient(180deg, white, #dddddd 40%, #cccccc);
+            }
+
+        </style>
+    </head>
+    <body>
+        <!-- Example of div tag -->
+        <div class="warning">
+            <img src="assets/images/cat.jpg" alt="cat" width="200px" height="200px">
+            <p> <b>My Favorite Animals</b> </p>
+        </div>
+        <div class="shadow-box">
+            <p> Here's a very interesting note displayed in a lovely shadowed box. </p>
+        </div>
+    </body>
+</html>
